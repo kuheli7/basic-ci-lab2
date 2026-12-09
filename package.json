@@ -1,0 +1,12 @@
+{
+  "name": "basic-ci-lab2",
+  "version": "1.0.0",
+  "description": "Lab 2: basic CI workflow with GitHub Actions",
+  "main": "src/grade.js",
+  "scripts": {
+    "lint": "node --check src/grade.js && node --check scripts/build.js",
+    "test": "node --test test/grade.test.js",
+    "build": "node scripts/build.js"
+  },
+  "license": "MIT"
+}
