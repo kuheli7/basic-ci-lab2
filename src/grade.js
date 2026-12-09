@@ -4,7 +4,7 @@ function getGrade(marks) {
   if (typeof marks !== "number" || marks < 0 || marks > 100) {
     throw new Error("Marks must be a number between 0 and 100");
   }
-  if (marks >= 96) return "A+";
+  if (marks >= 90) return "A+";
   if (marks >= 80) return "A";
   if (marks >= 70) return "B";
   if (marks >= 60) return "C";
